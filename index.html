@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Bingo Cultural · Mi cartón</title>
+<title>Bingo – Servicio Cultural · Mi cartón</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
@@ -51,7 +51,7 @@ input:focus{outline:none;border-color:var(--or)}
 .seg button:focus-visible{outline:3px solid var(--pink);outline-offset:1px}
 </style>
 <section id="reg">
-  <h1>Bingo Cultural</h1>
+  <h1>Bingo – Servicio Cultural</h1>
   <p class="lead">Escribe tus datos y recibe tu cartón. Cada cartón se genera al azar y es único.</p>
   <form id="f" novalidate>
     <label>Nombre y apellido<input id="nom" autocomplete="name" maxlength="40" placeholder="Ej. María Quispe"></label>
@@ -214,8 +214,7 @@ async function lienzo(){
   x.fillStyle='#fff4ea';x.fillRect(0,0,W,H);
   x.fillStyle='#F96F00';x.fillRect(0,0,W,250);
   const lg=$('logo');if(lg.complete&&lg.naturalWidth){const lh=96,lw=lh*lg.naturalWidth/lg.naturalHeight;x.drawImage(lg,60,44,lw,lh)}
-  x.fillStyle='#fff';x.font='800 58px Lexend,sans-serif';x.textBaseline='alphabetic';x.fillText('Bingo Cultural',60,212);
-  x.font='600 28px Lexend,sans-serif';x.textAlign='right';x.fillText('Servicio Cultural',W-60,212);x.textAlign='left';
+  x.fillStyle='#fff';x.font='800 58px Lexend,sans-serif';x.textBaseline='alphabetic';x.fillText('Bingo – Servicio Cultural',60,212);
   x.fillStyle='#7a5a44';x.font='400 28px Lexend,sans-serif';x.fillText('Cartón de',60,312);
   x.fillStyle='#22140a';x.font='800 50px Lexend,sans-serif';
   let nm=S.nom;while(x.measureText(nm).width>W-120&&nm.length>4)nm=nm.slice(0,-2)+'…';x.fillText(nm,60,370);
